@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="20" viewBox="0 0 1200 20" fill="none">
+  <defs>
+    <linearGradient id="l" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#8b5cf6" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#8b5cf6" stop-opacity="0.6"/>
+      <stop offset="1" stop-color="#38bdf8" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="p" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.3" stop-color="#a78bfa"/>
+      <stop offset="1" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      @keyframes run { from { transform: translateX(-80px); } to { transform: translateX(1280px); } }
+      .p { animation: run 4.5s cubic-bezier(.45,0,.55,1) infinite; }
+    </style>
+  </defs>
+  <rect x="0" y="9.5" width="1200" height="1" fill="url(#l)"/>
+  <g class="p"><ellipse cx="0" cy="10" rx="70" ry="5" fill="url(#p)"/></g>
+  <rect x="594" y="4" width="12" height="12" rx="2" transform="rotate(45 600 10)" fill="#0d1117" stroke="#a78bfa" stroke-width="1.5"/>
+</svg>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="220" viewBox="0 0 1200 220" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#061a33"/>
+      <stop offset="0.5" stop-color="#140c33"/>
+      <stop offset="1" stop-color="#070a12"/>
+    </linearGradient>
+    <linearGradient id="txt" x1="300" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#c4b5fd"/>
+      <stop offset="0.5" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#7dd3fc"/>
+    </linearGradient>
+    <linearGradient id="border" x1="0" y1="0" x2="1200" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#38bdf8" stop-opacity="0.8"/>
+      <stop offset="0.5" stop-color="#ffffff" stop-opacity="0.08"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0.8"/>
+    </linearGradient>
+    <clipPath id="c"><rect x="1" y="1" width="1198" height="218" rx="22"/></clipPath>
+    <style>
+      .f { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
+      @keyframes w1 { from { transform: translateX(0); } to { transform: translateX(-600px); } }
+      @keyframes rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+      .w1 { animation: w1 10s linear infinite; }
+      .w2 { animation: w1 16s linear infinite reverse; }
+      .a { animation: rise 1s ease-out .2s both; }
+      .b { animation: rise 1s ease-out .5s both; }
+    </style>
+  </defs>
+  <g clip-path="url(#c)">
+    <rect width="1200" height="220" fill="url(#bg)"/>
+    <g class="w2" opacity="0.35">
+      <path d="M-600 170 Q-450 140 -300 170 T0 170 T300 170 T600 170 T900 170 T1200 170 T1500 170 T1800 170 V220 H-600Z" fill="#38bdf8" fill-opacity="0.35"/>
+    </g>
+    <g class="w1" opacity="0.6">
+      <path d="M0 185 Q150 160 300 185 T600 185 T900 185 T1200 185 T1500 185 T1800 185 V220 H0Z" fill="#8b5cf6" fill-opacity="0.45"/>
+    </g>
+    <g class="a">
+      <text x="600" y="88" text-anchor="middle" class="f" font-size="38" font-weight="800" letter-spacing="-0.5" fill="url(#txt)">Let's build something remarkable.</text>
+    </g>
+    <g class="b">
+      <text x="600" y="126" text-anchor="middle" class="f" font-size="17" fill="#94a3b8">Architecture · Backend · Cross-Platform · Integration</text>
+    </g>
+  </g>
+  <rect x="1" y="1" width="1198" height="218" rx="22" stroke="url(#border)" stroke-width="1.5"/>
+</svg>
