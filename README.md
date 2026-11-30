@@ -16,8 +16,8 @@
 <h2 align="center">🧑‍💻 About Me</h2>
 
 <p align="center">
-  <b>I design and build enterprise-grade platforms end to end</b>: backend APIs, business logic and data,<br/>
-  through to native mobile, desktop and web clients.<br/>
+  <b>I design and build enterprise-grade platforms end to end</b>: backend APIs, business logic and data,
+  through to native mobile, desktop and web clients.
   I care about systems that <b>scale</b>, stay <b>secure</b>, and remain <b>easy to maintain</b> years after launch.
 </p>
 
