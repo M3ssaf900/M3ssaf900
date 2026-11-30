@@ -54,6 +54,7 @@
 <img src="https://img.shields.io/badge/.NET_MAUI-512BD4?style=for-the-badge&logo=dotnet&logoColor=white"/>
 <img src="https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white"/>
 <img src="https://img.shields.io/badge/EF_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white"/>
+<br/>
 <img src="https://img.shields.io/badge/SignalR-512BD4?style=for-the-badge&logo=dotnet&logoColor=white"/>
 <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white"/>
@@ -101,16 +102,11 @@
 
 <img src="./assets/divider.svg" width="100%"/>
 
-<h2 align="center">📊 GitHub Activity</h2>
+<h2 align="center">📈 Contributions</h2>
 
 <div align="center">
 
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=M3ssaf900&theme=github_dark" width="100%"/>
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=M3ssaf900&theme=github_dark" width="49%"/>
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=M3ssaf900&theme=github_dark&utcOffset=3" width="49%"/>
-
-<img src="https://streak-stats.demolab.com?user=M3ssaf900&theme=github-dark-blue&hide_border=true&background=0d1117&ring=8b5cf6&fire=38bdf8&currStreakLabel=a78bfa&date_format=j%20M%5B%20Y%5D" width="70%"/>
 
 </div>
 
@@ -133,7 +129,7 @@
 
 <br/><br/>
 
-<sub>Open to <b>architecture & system-design consulting</b>, <b>backend · cross-platform · integration projects</b>, and <b>long-term collaboration</b>.</sub>
+<h3>Open to architecture & system-design consulting,<br/>backend · cross-platform · integration projects, and long-term collaboration.</h3>
 
 <br/><br/>
 
